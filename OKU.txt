@@ -1,0 +1,30 @@
+SON DURAK – LOST ROUTE (V14)
+Windows x64 | Godot 4.6.3
+
+BAŞLATMA
+BASLAT.cmd veya SonDurak-V14.exe dosyasını çalıştırın.
+(Eski sürümler yedek olarak korunur. Mevcut kaydınız V14 ile tam uyumludur.)
+OpenGL 3.3 uyumlu bir ekran kartı sürücüsü gerekir.
+
+KONTROLLER
+WASD: hareket / sürüş   Fare: bakış
+E: etkileşim (çeşmeden su iç, manav/büfe, hayvan barınağı, evcil hayvanla ilgilen, araca bin/in, balık tut, yemek pişir, hazine kaz)
+Y: EVCİL HAYVAN MENÜSÜ (Kedi/Köpeğini sev, besle, oyun oyna, takip et/bekle)
+Tab: KASABA AKILLI TELEFONU (Vale araç çağır, hava tahmini, kargo, cep müzik çalar, dedektör, evcil hayvan)
+Shift: koşma / araçta fren   Space: zıpla / sürüşte DRİFT / balık çekerken
+L: sürüşte HIZ SABİTLEYİCİ   X: korna / taksi yolcusu al   T: radyo
+B: envanter   1–4: hızlı eşya ye/iç   G: seçili eşyayı kullan   V: araç bagajı
+M: vadi haritası (Sol tık: GPS hedefi)   N: kargo/taksi   J: günlük görevler
+K: başarımlar & albüm (18 başarım)   P: fotoğraf çek
+F: fener   C: 1. şahıs kokpit / 3. şahıs kamera   H: farlar   Q/R: sinyaller
+Ctrl: eğil   Esc: menü
+
+V14 YENİLİKLERİ (V13'ün üzerine)
+- Sahiplenilebilir 3D Kedi & Köpek (Hayvan Barınağı): Merkezdeki Hayvan Barınağı'ndan Pamuk (Tekir Kedi · 20 ₺) veya Karabaş (Altın Köpek · 25 ₺) sahiplen! Yanında yürür, kuyruğunu sallar, araca binince seninle gelir. Yaklaşıp [E] veya [Y] ile sev, mama/balık/süt ile besle, top oynayıp Sağlığını (Can) artır!
+- 6 Sokak Su Çeşmesi: Kasabanın çeşitli noktalarında geleneksel taş su çeşmeleri! [E] ile soğuk kaynak suyu içince susuzluğun gider, Sağlığın (+12 Can) ve enerjin yükselir.
+- 4 Sokak Manavı & Büfe Tezgâhı: Marketler arasındaki açık hava manav ve büfelerinden tek tıkla taze meyve (Muz, Portakal, Üzüm, Çilek, Armut, Şeftali, Elma), sıcak sokak yemekleri (Simit, Tost, Gözleme, Döner Dürüm), Ayran, Su ve Kedi/Köpek Maması alıp anında ye/iç ya da çantana koy!
+- Yeni Meyve Tarifleri & Sağlık Sistemi: Su, ayran, taze meyveler ve sokak yemekleri artık Sağlık (Can) da yükseltir. Evde 2 yeni tarif: Meyve Salatası ve Taze Meyve Suyu!
+- 2 Yeni Başarım: Hayvan Dostu ve Sağlıklı Yaşam (toplam 18 başarım).
+
+Godot Engine MIT lisansı
+https://godotengine.org/license/
